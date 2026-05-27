@@ -1,5 +1,7 @@
 package com.example.app;
 
+import com.example.core.Translator;
+
 import java.util.Scanner;
 
 /**
